@@ -15,6 +15,13 @@ The project demonstrates the ability to transform raw retail data into interacti
 
 ![Product Profitability Dashboard](Product_Profitability.png)
 
+### Customer Details and Spending Analysis
+
+![Customer Transaction History Dashboard](Customer_Transaction_History.png)
+
+This drillthrough dashboard provides customer-level insights into spending, transaction history, product purchases, and profitability.
+
+
 
 
 ## Project Objectives
