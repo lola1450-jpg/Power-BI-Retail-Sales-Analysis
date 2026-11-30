@@ -11,6 +11,11 @@ The project demonstrates the ability to transform raw retail data into interacti
 
 ![Retail Sales and Customer Analysis Dashboard](Sales_Performance.png)
 
+### Product Profitability and Margin
+
+![Product Profitability Dashboard](Product_Profitability.png)
+
+
 
 ## Project Objectives
 
