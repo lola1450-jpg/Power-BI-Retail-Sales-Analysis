@@ -1,2 +1,84 @@
-# Power-BI-Retail-Sales-Analysis
-Interactive Power BI dashboard analyzing retail sales, revenue trends, product profitability, customer behavior, and key performance indicators using DAX and data modeling.
+
+# Power BI Retail Sales Analysis
+
+## Project Overview
+
+This data analytics portfolio project uses Microsoft Power BI to analyze retail sales performance, revenue trends, product profitability, and customer purchasing behavior.
+
+The project demonstrates the ability to transform raw retail data into interactive dashboards and actionable business insights.
+
+## Project Objectives
+
+- Monitor key retail performance indicators (KPIs).
+- Analyze revenue trends over time.
+- Evaluate product profitability and profit margins.
+- Identify high-value customers.
+- Analyze customer purchasing behavior.
+- Support data-driven business decision-making.
+
+## Tools and Technologies
+
+- Microsoft Power BI Desktop
+- Data Analysis Expressions (DAX)
+- Data Modeling
+- Data Visualization
+- Time Intelligence
+- Row-Level Security (RLS)
+
+## Technical Skills Demonstrated
+
+- Data preparation and transformation
+- Semantic modeling and table relationships
+- Calendar table creation using CALENDARAUTO()
+- DAX measures and calculated columns
+- KPI development
+- Month-over-month profit analysis
+- Interactive dashboard development
+- Drillthrough functionality
+- Role-based data access
+
+## Dashboard Features
+
+### Sales Performance
+- Total revenue and transaction KPIs
+- Revenue trends over time
+- Revenue by product category
+- Revenue by customer gender
+
+### Product Profitability
+- Total profit
+- Profit margin percentage
+- Monthly profit trends
+- Month-over-month profit variation
+
+### Customer Analysis
+- Top 10 customers by revenue
+- Customer transaction history
+- Interactive customer drillthrough
+
+### Data Security
+- Row-Level Security by product category
+- Role-based access for product managers
+
+## Business Applications
+
+- Identify high-performing product categories.
+- Monitor changes in revenue and profitability.
+- Identify valuable customers and purchasing patterns.
+- Support product and customer management strategies.
+- Restrict access to category-specific business information.
+
+## Project Files
+
+- [View Project Report (PDF)](Retail_Sales_Dashboard.pdf)
+- [Download Power BI Project (.pbix)](Power%20BI%20Project.pbix)
+
+## Conclusion
+
+This project demonstrates practical experience in business intelligence, data modeling, DAX calculations, interactive reporting, and translating retail data into meaningful business insights.
+
+## Author
+
+Ojeta Oke
+
+Data Analytics Portfolio | Power BI | SQL | Python | Excel
