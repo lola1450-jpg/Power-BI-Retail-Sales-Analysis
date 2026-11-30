@@ -7,6 +7,11 @@ This data analytics portfolio project uses Microsoft Power BI to analyze retail 
 
 The project demonstrates the ability to transform raw retail data into interactive dashboards and actionable business insights.
 
+## Dashboard Preview
+
+![Retail Sales and Customer Analysis Dashboard](Sales_Performance.png)
+
+
 ## Project Objectives
 
 - Monitor key retail performance indicators (KPIs).
