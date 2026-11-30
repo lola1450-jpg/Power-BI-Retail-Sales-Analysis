@@ -77,6 +77,40 @@ This drillthrough dashboard provides customer-level insights into spending, tran
 - Row-Level Security by product category
 - Role-based access for product managers
 
+## Key Business Findings
+
+### Overall Sales Performance
+
+| Key Performance Indicator | Result |
+|---|---:|
+| Total Revenue | $456,000 |
+| Total Cost | $356,314 |
+| Total Profit | $99,686 |
+| Profit Margin | 21.86% |
+| Total Transactions | 1,000 |
+| Total Products Sold | 2,514 |
+| Average Customer Age | 41.39 years |
+| Unique Products | 15 |
+
+### Business Insights
+
+- Electronics generated the highest revenue at approximately $157,000.
+- Clothing achieved the highest profit margin among the three product categories.
+- Beauty generated the lowest revenue and profit margin, indicating an opportunity for profitability improvement.
+- Adults represented the largest customer age group at 41.4%.
+- Female customers contributed 51.06% of total revenue.
+- Customer CUST015 generated $2,000 in revenue and $500 in profit, achieving a 25% profit margin.
+
+### Business Recommendations
+
+- Prioritize inventory availability for high-performing electronics products.
+- Evaluate pricing and operating costs within the Beauty category to improve profitability.
+- Investigate factors contributing to Clothing's higher profit margin.
+- Develop targeted marketing campaigns based on customer demographics and purchasing behavior.
+- Monitor monthly profit variations to identify potential performance risks.
+- Use customer-level analysis to support targeted marketing and customer retention strategies.
+
+
 ## Business Applications
 
 - Identify high-performing product categories.
